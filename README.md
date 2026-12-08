@@ -27,7 +27,7 @@ A custom CNN on a VGG style architecture. Four blocks of paired 3x3 convolutions
 
 Adam with exponential learning rate decay from 0.001, 50 epochs, 128x128 input, batch size 16. Training took 3.1 hours.
 
-The design constraint was parameter count. Published models on this problem reach comparable accuracy with 24 million to 87 million parameters. This one has roughly 5 million, because the deployment target is a phone in a field rather than a server, and a model that cannot be shipped to the user solves nothing. The architecture choices follow from that: small input resolution, no pretrained backbone, regularisation carrying the load that depth would otherwise carry.
+The design constraint was parameter count. Published models on this problem reach comparable accuracy with 24 million to 87 million parameters. This one has roughly 5.4 million, from the model summary in the notebook, because the deployment target is a phone in a field rather than a server, and a model that cannot be shipped to the user solves nothing. The architecture choices follow from that: small input resolution, no pretrained backbone, regularisation carrying the load that depth would otherwise carry.
 
 ## Results
 
